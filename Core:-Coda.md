@@ -1,4 +1,5 @@
 Core: Coda is the 4th iteration in the Core: Shard line and gives access to the Delta unit.
+
 Core: Coda is built with
 
 ![item-copper](https://github.com/cyerce/lumirix/assets/91851995/20904f78-d7dc-43fa-8541-137efe567ea7) 12k 
@@ -11,3 +12,4 @@ Core: Coda is built with
 It also stores 18,000 items and allows for 32 more units to be created.
 The Core has 9500 health and is a 6x6 block.
 
+Core: Coda is succeeded by Core: Rhyme
